@@ -42,3 +42,15 @@ If you want to be really thorough at testing Aislingeach, here's a checklist.
   - [ ] On delete: the detail view dismisses automatically
   - [ ] On delete: the image disappears from Gallery view
 
+## Rate View
+- [ ] Default view displays a Start Rating button and introductory message
+- [ ] When image loads, it resets UI (zeroes out the star bars and disables submit button)
+- [ ] Image is loaded in "aspect fit" mode, showing the whole image but not adjusting the size of the view, aka 'letterboxed' mode.
+- [ ] When you drag on stars, it updates a bottom label with the number and description of the rating
+- [ ] Submit button does not activate unless both star ratings are picked
+- [ ] On submit, spinner is shown until image loads
+  - [ ] Kudos Earned and Images Rated updates properly (usually +13 and +1 respectively)
+
+## You View
+- [ ] Tapping in the API Key field should allow you to clear and paste or type in your API key
+- [ ] Tapping "Done" on the keyboard or navigating away should save your API key
