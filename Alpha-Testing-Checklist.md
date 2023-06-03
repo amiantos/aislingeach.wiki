@@ -21,3 +21,24 @@ If you want to be really thorough at testing Aislingeach, here's a checklist.
 - [ ] If you attempt an obviously NSFW generation, you will get a "(Code 42)" error message
 - [ ] Pressing "Dream" after generating an image will generate you a new one
 - [ ] After generating an image, the image appears in the Gallery view
+
+## Gallery View
+- [ ] As you generate images, they appear here.
+- [ ] Images are displayed to 'fill' the square, regardless of aspect ratio
+- [ ] Tapping on an image loads Image Detail View
+- [ ] Tapping "Prune" displays a warning message
+  - [ ] Tapping "Cancel" on the warning does nothing
+  - [ ] Tapping "OK" deletes all images that are not marked as a favorite
+- [ ] On delete, the view animates fluidly and does not crash
+
+## Image Detail View
+- [ ] Image is displayed full-width
+- [ ] Date image was created is displayed below
+- [ ] Full request data sent to the horde is displayed in JSON and fixed-width font
+- [ ] Share button brings up a share dialog where you can save image to photo library or share out
+- [ ] Favorite button toggles favorite
+  - [ ] Favorite toggle should update overlay icon in Gallery view
+- [ ] Delete button should delete the image
+  - [ ] On delete: the detail view dismisses automatically
+  - [ ] On delete: the image disappears from Gallery view
+
