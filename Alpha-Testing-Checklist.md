@@ -2,7 +2,7 @@
 
 If you want to be really thorough at testing Aislingeach, here's a checklist.
 
-> ⚠️ Last updated June 3rd, 2023 ⚠️ 
+> ⚠️ Last updated for TestFlight version 1.0 (2) ⚠️ 
 
 ## Generation Screen
 - [ ] Clicking "Generation" creates an image, even without login
